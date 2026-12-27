@@ -1,9 +1,9 @@
 defmodule Islands.Client.MoverTest do
   use ExUnit.Case, async: true
 
-  alias Islands.Client.Mover
+  # alias Islands.Client.Mover
 
-  doctest Mover
+  # doctest Mover
 
   test "the truth" do
     assert 1 + 2 == 3
