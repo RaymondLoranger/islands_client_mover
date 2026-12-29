@@ -4,7 +4,7 @@ defmodule Islands.Client.Mover.MixProject do
   def project do
     [
       app: :islands_client_mover,
-      version: "0.1.34",
+      version: "0.1.35",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       name: "Islands Client Mover",
